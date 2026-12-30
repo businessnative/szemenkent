@@ -1,0 +1,336 @@
+[
+  {
+    "file": "editorial/hero-main.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/glass-jars-on-shelf-6654106/",
+    "photographer": "Arina Krasnikova"
+  },
+  {
+    "file": "editorial/hero-detail.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/anonymous-person-pouring-out-almonds-from-eco-friendly-bag-7262995/",
+    "photographer": "Sarah Chai"
+  },
+  {
+    "file": "editorial/store-refill.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/person-shopping-in-store-3735170/",
+    "photographer": "Polina Tankilevitch"
+  },
+  {
+    "file": "editorial/store-counter.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/raw-pasta-near-sacks-with-nuts-7262760/",
+    "photographer": "Sarah Chai"
+  },
+  {
+    "file": "editorial/about-hands.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-a-person-holding-bread-and-a-glass-jar-6654104/",
+    "photographer": "Arina Krasnikova"
+  },
+  {
+    "file": "editorial/about-market.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/fresh-peppers-and-scallions-in-wooden-crate-33968568/",
+    "photographer": "Viridiana Rivera"
+  },
+  {
+    "file": "editorial/delivery.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/retro-style-parcel-tied-with-string-595910/",
+    "photographer": "freestocks.org"
+  },
+  {
+    "file": "editorial/cat-kamra.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/cereals-and-pasta-in-glass-jar-4856504/",
+    "photographer": "Vie Studio"
+  },
+  {
+    "file": "editorial/cat-furdo.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/zero-waste-organic-toiletries-on-marble-table-4202937/",
+    "photographer": "Karola G"
+  },
+  {
+    "file": "editorial/cat-haztartas.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/brush-on-bread-on-towels-5420515/",
+    "photographer": "Polina Kovaleva"
+  },
+  {
+    "file": "editorial/cat-utkozben.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/person-holding-white-net-bag-with-fruits-7879975/",
+    "photographer": "Tima Miroshnichenko"
+  },
+  {
+    "file": "editorial/journal-kamra.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/glass-jars-on-a-wooden-shelf-in-a-kitchen-6654122/",
+    "photographer": "Arina Krasnikova"
+  },
+  {
+    "file": "editorial/journal-tisztitoszer.jpg",
+    "source": "unsplash",
+    "pageUrl": "https://unsplash.com/photos/F5kbceemh8U",
+    "photographer": "Jasmin Friesen"
+  },
+  {
+    "file": "editorial/journal-piac.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/woman-in-brown-blouse-buying-fresh-fruits-on-a-stall-8805197/",
+    "photographer": "Mike Jones"
+  },
+  {
+    "file": "products/kulacs.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/stainless-bottle-on-the-table-7879851/",
+    "photographer": "Tima Miroshnichenko"
+  },
+  {
+    "file": "products/vaszontaska.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/a-person-holding-a-tote-bag-6787035/",
+    "photographer": "Artem Podrez"
+  },
+  {
+    "file": "products/halos-szatyor.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/person-holding-oranges-in-a-white-net-bag-3737620/",
+    "photographer": "cottonbro studio"
+  },
+  {
+    "file": "products/etelhordo.jpg",
+    "source": "unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-sandwich-in-a-metal-container-on-a-marble-table-J-Td0wZ_FgA",
+    "photographer": "Jack Cole"
+  },
+  {
+    "file": "products/szilard-sampon.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/soap-cubes-in-bowl-18210704/",
+    "photographer": "Ylanite Koppens"
+  },
+  {
+    "file": "products/kezmuves-szappan.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/handmade-organic-soaps-5420572/",
+    "photographer": "Polina Kovaleva"
+  },
+  {
+    "file": "products/bambusz-fogkefe.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/food-wood-dawn-dirty-4406802/",
+    "photographer": "alleksana"
+  },
+  {
+    "file": "products/luffa.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/natural-loofah-scrubbing-sponge-5420584/",
+    "photographer": "Polina Kovaleva"
+  },
+  {
+    "file": "products/borotva.jpg",
+    "source": "unsplash",
+    "pageUrl": "https://unsplash.com/photos/gold-color-shaver-on-white-surface-q5XH9jdvtHU",
+    "photographer": "Laura Mitulla"
+  },
+  {
+    "file": "products/dezodor.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/yellow-round-container-on-a-white-surface-7796454/",
+    "photographer": "Alesia Kozik"
+  },
+  {
+    "file": "products/mosogatokefe.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/brush-on-white-fabric-5420583/",
+    "photographer": "Polina Kovaleva"
+  },
+  {
+    "file": "products/mosodio.jpg",
+    "source": "unsplash",
+    "pageUrl": "https://unsplash.com/photos/brown-and-black-stones-on-white-textile-YXEuck_BevY",
+    "photographer": "Alexandra Tran"
+  },
+  {
+    "file": "products/mososzoda.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/two-clear-glass-jars-743984/",
+    "photographer": "Jess Bailey Designs"
+  },
+  {
+    "file": "products/mosogatoszer.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/amber-glass-bottles-on-wooden-tray-7795755/",
+    "photographer": "(lásd a Pexels oldalon)"
+  },
+  {
+    "file": "products/voroslencse.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/food-dinner-lunch-meal-8108213/",
+    "photographer": "MART PRODUCTION"
+  },
+  {
+    "file": "products/basmati-rizs.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/white-rice-grains-on-wooden-spoons-7421204/",
+    "photographer": "Vie Studio"
+  },
+  {
+    "file": "products/zabpehely.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/oats-in-a-glass-jar-8108175/",
+    "photographer": "MART PRODUCTION"
+  },
+  {
+    "file": "products/mandula.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/almond-nuts-on-white-ceramic-bowl-4499219/",
+    "photographer": "Antoni Shkraba"
+  },
+  {
+    "file": "products/kesudio.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/a-bowl-with-cashews-standing-on-a-wooden-cutting-board-4499222/",
+    "photographer": "Antoni Shkraba"
+  },
+  {
+    "file": "products/csicseriborso.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/chickpeas-on-brown-table-7421387/",
+    "photographer": "Vie Studio"
+  },
+  {
+    "file": "products/quinoa.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/quinoa-grains-on-a-spoon-7421203/",
+    "photographer": "Vie Studio"
+  },
+  {
+    "file": "products/aszalt-sargabarack.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/apricot-on-white-ceramic-bowl-4499215/",
+    "photographer": "Antoni Shkraba"
+  },
+  {
+    "file": "products/szemes-kave.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/close-up-shot-of-coffee-beans-in-a-bowl-7658155/",
+    "photographer": "Cup of Couple"
+  },
+  {
+    "file": "products/gyogytea.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/dried-herbs-in-a-glass-7734747/",
+    "photographer": "Liana Horodetska"
+  },
+  {
+    "file": "products/olivaolaj.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/bottle-of-olive-oil-beside-a-white-saucer-7656594/",
+    "photographer": "Cup of Couple"
+  },
+  {
+    "file": "products/tonkolyteszta.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/fusilli-pasta-on-white-textile-8107996/",
+    "photographer": "MART PRODUCTION"
+  },
+  {
+    "file": "products/tonkolyliszt.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/glass-jars-on-shelf-6654106/",
+    "photographer": "Arina Krasnikova",
+    "note": "kivágás"
+  },
+  {
+    "file": "products/citromsav.jpg",
+    "source": "unsplash",
+    "pageUrl": "https://unsplash.com/photos/F5kbceemh8U",
+    "photographer": "Jasmin Friesen",
+    "note": "kivágás"
+  },
+  {
+    "file": "products/etelecet.jpg",
+    "source": "unsplash",
+    "pageUrl": "https://unsplash.com/photos/F5kbceemh8U",
+    "photographer": "Jasmin Friesen",
+    "note": "kivágás"
+  },
+  {
+    "file": "products/folyekony-mososzer.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/amber-dispenser-and-dropper-bottle-7795400/",
+    "photographer": "(lásd a Pexels oldalon)",
+    "note": null
+  },
+  {
+    "file": "sets/set-kamra.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/clear-glass-jars-with-brown-powder-3847466/",
+    "photographer": "ready made"
+  },
+  {
+    "file": "sets/set-alberlet.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/uncooked-beans-and-pasta-in-recyclable-containers-7055126/",
+    "photographer": "Pavel Danilyuk"
+  },
+  {
+    "file": "sets/set-furdo.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/top-view-of-wooden-bathroom-accessories-7303924/",
+    "photographer": "Cup of Couple"
+  },
+  {
+    "file": "sets/set-otthon.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/kitchen-cleaning-set-high-angle-view-10573262/",
+    "photographer": "Ron Lach"
+  },
+  {
+    "file": "sets/gift-kaveszunet.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/coffee-beans-in-a-jar-and-coffee-in-a-cup-on-a-wooden-board-8023847/",
+    "photographer": "Mateusz Feliksik"
+  },
+  {
+    "file": "sets/gift-kenyeztetes.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/white-bar-soaps-and-dried-roses-on-ceramic-tray-7055165/",
+    "photographer": "Pavel Danilyuk"
+  },
+  {
+    "file": "sets/gift-elso-lepesek.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/a-person-in-gray-crop-top-holding-stainless-tumbler-7879796/",
+    "photographer": "Tima Miroshnichenko"
+  },
+  {
+    "file": "sets/gift-wrapped.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/a-person-wrapping-a-package-using-brown-paper-6461510/",
+    "photographer": "Pavel Danilyuk"
+  },
+  {
+    "file": "sets/recipe-dhal.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/vegan-lentil-dhal-28286241/",
+    "photographer": "Nic Wood"
+  },
+  {
+    "file": "sets/recipe-granola.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/homemade-granola-on-baking-tray-with-honey-jar-31024449/",
+    "photographer": "Kate L"
+  },
+  {
+    "file": "sets/recipe-hummusz.jpg",
+    "source": "pexels",
+    "pageUrl": "https://www.pexels.com/photo/delicious-homemade-hummus-on-cutting-board-37420703/",
+    "photographer": "Lidya Kohen"
+  }
+]
